@@ -11,3 +11,13 @@ brew install --cask 609-research/tap/opa-notch
 ```
 
 Update with `brew upgrade --cask opa-notch`.
+
+## foni
+
+[foni](https://github.com/609-RESEARCH/foni): private dictation for the Mac, running entirely on device.
+
+```bash
+brew install --cask 609-research/tap/foni
+```
+
+Update with `brew upgrade --cask foni`.
