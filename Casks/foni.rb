@@ -4,7 +4,7 @@ cask "foni" do
 
   url "https://github.com/609-RESEARCH/foni/releases/download/v#{version}/foni.dmg"
   name "foni"
-  desc "Private dictation that runs entirely on your Mac"
+  desc "Private dictation that runs entirely on device"
   homepage "https://github.com/609-RESEARCH/foni"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "foni" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "foni.app"
 
