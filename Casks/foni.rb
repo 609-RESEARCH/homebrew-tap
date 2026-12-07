@@ -1,6 +1,6 @@
 cask "foni" do
-  version "0.2.0"
-  sha256 "d9bb519b69586845ad7799308fafffe637e7ac04ad5076c596eab3917e560403"
+  version "0.2.1"
+  sha256 "cc9ac0ddd22141b2db55bc7e92b3cff5bc506b520331ea11157afccfea3ac526"
 
   url "https://github.com/609-RESEARCH/foni/releases/download/v#{version}/foni.dmg"
   name "foni"
